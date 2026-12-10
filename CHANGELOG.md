@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.3](https://github.com/einarsi/padelbot/compare/v1.8.2...v1.8.3) (2026-12-10)
+
+
+### 🧹 Chores
+
+* **deps:** bump astral-sh/uv from 0.13.10 to 0.13.13 ([#190](https://github.com/einarsi/padelbot/issues/190)) ([31747d4](https://github.com/einarsi/padelbot/commit/31747d4467190c8b5739bee86788394f22c6d52c))
+* **deps:** bump uvicorn from 0.54.0 to 0.55.0 ([#189](https://github.com/einarsi/padelbot/issues/189)) ([a2f5297](https://github.com/einarsi/padelbot/commit/a2f529739cc078319667c414394096f313240109))
+
 ## [1.8.2](https://github.com/einarsi/padelbot/compare/v1.8.1...v1.8.2) (2026-11-25)
 
 
