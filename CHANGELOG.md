@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.8.5](https://github.com/einarsi/padelbot/compare/v1.8.4...v1.8.5) (2026-12-22)
+
+
+### 🧹 Chores
+
+* **deps:** bump astral-sh/uv from 0.13.15 to 0.14.0 ([#200](https://github.com/einarsi/padelbot/issues/200)) ([fd0983a](https://github.com/einarsi/padelbot/commit/fd0983a56791528b368df5a18cc820d94cf36c4a))
+* **deps:** bump mypy from 2.4.1 to 2.5.0 ([#199](https://github.com/einarsi/padelbot/issues/199)) ([2a6c008](https://github.com/einarsi/padelbot/commit/2a6c008934559ddc92e01599b00f5c01beefdc1c))
+* **deps:** bump ruff from 0.17.7 to 0.17.8 ([#197](https://github.com/einarsi/padelbot/issues/197)) ([0452f5d](https://github.com/einarsi/padelbot/commit/0452f5d9218cae8c6057df7f13ad2f696f9a23fe))
+* **deps:** bump types-python-dateutil from 2.9.0.20261122 to 2.9.0.20261218 ([#196](https://github.com/einarsi/padelbot/issues/196)) ([9db3661](https://github.com/einarsi/padelbot/commit/9db3661b7787bececfd11e4a83b8139e5804dd87))
+* **deps:** bump uvicorn from 0.55.0 to 0.58.0 ([#198](https://github.com/einarsi/padelbot/issues/198)) ([2509df6](https://github.com/einarsi/padelbot/commit/2509df64d74d3770245614f6872c43b6dcbf4e7f))
+
 ## [1.8.4](https://github.com/einarsi/padelbot/compare/v1.8.3...v1.8.4) (2026-12-19)
 
 
