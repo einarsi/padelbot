@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.8.6](https://github.com/einarsi/padelbot/compare/v1.8.5...v1.8.6) (2026-12-30)
+
+
+### 🧹 Chores
+
+* **deps:** bump starlette from 1.10.0 to 1.11.2 ([#204](https://github.com/einarsi/padelbot/issues/204)) ([9ff13ec](https://github.com/einarsi/padelbot/commit/9ff13ec3cb9efab7bc2ccb8dfaa5422a6bb54755))
+* **deps:** bump types-aiofiles from 25.1.0.20261107 to 25.1.0.20261220 ([#202](https://github.com/einarsi/padelbot/issues/202)) ([c705a98](https://github.com/einarsi/padelbot/commit/c705a980cc54df62d524047d8340f851d323434a))
+* **deps:** bump types-python-dateutil from 2.9.0.20261218 to 2.9.0.20261223 ([#203](https://github.com/einarsi/padelbot/issues/203)) ([920c151](https://github.com/einarsi/padelbot/commit/920c151d27fea2fa71f970e82da2e39e74e7c835))
+
 ## [1.8.5](https://github.com/einarsi/padelbot/compare/v1.8.4...v1.8.5) (2026-12-22)
 
 
